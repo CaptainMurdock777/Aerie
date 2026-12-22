@@ -1,0 +1,4 @@
+#!/bin/sh
+# Run the soc CLI from the source tree.
+here="$(cd "$(dirname "$0")/.." && pwd)"
+PYTHONPATH="$here/src${PYTHONPATH:+:$PYTHONPATH}" exec python3 -m aerie "$@"

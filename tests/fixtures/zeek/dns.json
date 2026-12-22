@@ -1,0 +1,1 @@
+{"ts":1796637602.5,"uid":"C3","id.orig_h":"192.168.0.50","id.orig_p":5353,"id.resp_h":"192.168.0.1","id.resp_p":53,"proto":"udp","query":"aGVsbG8gd29ybGQgdGhpcyBpcyBhIHZlcnkgbG9uZyBsYWJlbCB0aGF0IGxvb2tzIGxpa2UgZXhmaWw.evil.example","qtype_name":"TXT","rcode_name":"NOERROR"}

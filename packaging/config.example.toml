@@ -1,0 +1,20 @@
+# ~/.config/aerie/config.toml  (service: /etc/aerie/config.toml)
+# Only set what differs from the defaults in src/aerie/config.py.
+
+[sources]
+suricata_eve = "/var/log/suricata/eve.json"
+# zeek_dir   = "/opt/zeek/logs/current"     # found automatically; set only if elsewhere
+auth_log     = "/var/log/auth.log"          # falls back to journald if absent
+fail2ban_log = "/var/log/fail2ban.log"
+
+[network]
+# Defaults cover every private range (10/8, 172.16/12, 192.168/16, 100.64/10,
+# IPv6 ULA and link-local). Narrow it to your own LAN if you like:
+# local_nets = ["192.168.1.0/24"]
+
+[protected]
+offline_after = 900
+
+[rules.ssh_bruteforce]
+threshold = 10
+window = 300

@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Build artifacts
+build/
+dist/
+*.deb
+*.buildinfo
+*.changes
+packaging/debian/.debhelper/
+packaging/debian/*.substvars
+packaging/debian/files
+
+# Runtime
+*.log
+*.sqlite
+*.db
+
+# Claude local settings
+.claude/settings.local.json
